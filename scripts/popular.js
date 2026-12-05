@@ -43,7 +43,7 @@ async function popular() {
     if (!(await Agente.exists({ email: 'ricoyinterprise@gmail.com' }))) {
         await Agente.create({
             nome: 'Ricoy Interprise Exemplo', cnpj: '67.324.530/2202-00', endereco: 'Av. Exemplo, 300',
-            tipo: 'Ricoy Interprise', email: 'ricoyinterprise@gmail.com', senha: senha,
+            tipo: 'Banco', email: 'ricoyinterprise@gmail.com', senha: senha,
         });
     }
 

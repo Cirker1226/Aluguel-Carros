@@ -171,13 +171,27 @@ npm --prefix client install
 npm run popular
 ```
 
-Cria 9 automóveis e os usuários abaixo. Pode ser executado mais de uma vez sem apagar nada.
+Cria os usuários e os automóveis abaixo. Pode ser executado mais de uma vez: só cria o que ainda não existe e não apaga nada.
 
-| E-mail | Perfil | Senha |
-|---|---|---|
-| cliente@exemplo.com | Cliente | 123456 |
-| empresa@exemplo.com | Agente (Empresa) | 123456 |
-| banco@exemplo.com | Agente (Banco) | 123456 |
+| Nome | E-mail | Perfil | Senha |
+|---|---|---|---|
+| Matheus Ricoy | ricoy@gmail.com | Cliente | 123456 |
+| Ricoy Automoveis | ricoyautomoveis@gmail.com | Agente (Empresa) | 123456 |
+| Ricoy Interprise Exemplo | ricoyinterprise@gmail.com | Agente (Banco) | 123456 |
+
+O cliente de exemplo é analista e tem um vínculo (Empresa X, R$ 3.500). Os 9 automóveis pertencem à Ricoy Automoveis:
+
+| Marca | Modelo | Ano | Placa | Matrícula |
+|---|---|---|---|---|
+| Fiat | Argo | 2020 | ABC1D23 | V001 |
+| Volkswagen | Polo | 2018 | DEF4G56 | V002 |
+| Chevrolet | Onix | 2020 | GHI7J89 | V003 |
+| Hyundai | HB20S | 2021 | JKL2M34 | V004 |
+| Toyota | Corolla | 2020 | MNO5P67 | V005 |
+| Jeep | Compass | 2018 | PQR8S90 | V006 |
+| Honda | Civic | 2022 | STU1V23 | V007 |
+| Renault | Kwid | 2023 | VWX4Y56 | V008 |
+| Ford | Mustang GT | 2018 | YZA7B89 | V009 |
 
 ### ⚡ Como Executar a Aplicação
 
@@ -233,6 +247,8 @@ Abra http://localhost:3000.
 
 ## 🎥 Demonstração
 
+Telas com os dados de exemplo criados pelo `npm run popular`.
+
 | Login | Cadastro de cliente |
 | :---: | :---: |
 | <img src="docs/imagens/login.png" alt="Tela de login" width="420px"> | <img src="docs/imagens/cadastro-cliente.png" alt="Tela de cadastro de cliente" width="420px"> |
@@ -276,7 +292,9 @@ O repositório não tem testes automatizados. Para testar manualmente, com os da
 ## 🙏 Agradecimentos
 
 * **Prof. Rommel Carneiro**, pela orientação no desenvolvimento do projeto.
+
 ---
+
 
 ## 📄 Licença
 

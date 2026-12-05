@@ -1,0 +1,2 @@
+.mensagem { padding: 10px 14px; border: 1px solid var(--linha); border-radius: var(--raio-menor); background: var(--campo); }
+.mensagem.erro { border-color: #6b2327; background: #2a1214; color: #ffd0d2; }

@@ -1,0 +1,19 @@
+button {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 9px 18px;
+    border: 1px solid var(--vermelho);
+    border-radius: var(--raio-menor);
+    background: var(--vermelho);
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.15s ease-out, border-color 0.15s ease-out;
+}
+button:hover { background: #ac0e15; border-color: #ac0e15; }
+
+/* Botao menos importante: so a borda */
+.secundario { background: transparent; color: var(--branco); border-color: var(--linha); }
+.secundario:hover { background: var(--campo); border-color: #4a4d55; }
+
+.pequeno { font-size: 0.85rem; padding: 6px 12px; }

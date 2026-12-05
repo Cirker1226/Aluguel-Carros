@@ -1,0 +1,18 @@
+.campo { min-width: 0; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; font-weight: 600; color: var(--suave); }
+input, select, textarea {
+    width: 100%;
+    font-family: 'Barlow', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    padding: 10px 12px;
+    background: var(--campo);
+    color: var(--branco);
+    border: 1px solid var(--linha);
+    border-radius: var(--raio-menor);
+    transition: border-color 0.15s ease-out;
+}
+input:hover, select:hover, textarea:hover { border-color: #4a4d55; }
+input:focus, select:focus, textarea:focus { border-color: var(--vermelho-claro); }
+select:disabled { opacity: 0.5; }
+textarea { min-height: 88px; resize: vertical; }

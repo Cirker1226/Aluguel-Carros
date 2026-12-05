@@ -1,0 +1,6 @@
+.layout { display: flex; min-height: 100vh; }
+.conteudo { flex: 1; min-width: 0; max-width: 1220px; margin: 0 auto; padding: 32px 28px 56px; }
+@media (max-width: 760px) {
+    .layout { flex-direction: column; }
+    .conteudo { width: 100%; padding: 24px 16px 40px; }
+}

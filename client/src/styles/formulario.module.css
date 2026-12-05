@@ -1,0 +1,14 @@
+.formulario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    align-items: end;
+    padding: 28px;
+    margin-bottom: 28px;
+    background: var(--painel);
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+}
+/* Titulo, vinculos, botoes e mensagem ocupam a linha toda */
+.formulario h2, .formulario h3, .formulario .linhaToda { grid-column: 1 / -1; margin-bottom: 0; }
+.formulario .acoesForm { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }

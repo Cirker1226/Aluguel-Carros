@@ -1,0 +1,40 @@
+/* Fonte, cores e o que vale para o site inteiro */
+@font-face { font-family: 'Barlow'; font-weight: 400; font-display: swap; src: url('/fontes/barlow-400-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 600; font-display: swap; src: url('/fontes/barlow-600-latin.woff2') format('woff2'); }
+
+:root {
+    color-scheme: dark;
+    --fundo: #0f1012;
+    --painel: #17181b;
+    --campo: #1e2024;
+    --linha: #2b2d33;
+    --branco: #f2f2f4;
+    --suave: #a3a6ae;
+    --vermelho: #d0121a;
+    --vermelho-claro: #ff5a60;
+    --raio: 12px;
+    --raio-menor: 8px;
+}
+
+* { box-sizing: border-box; }
+
+/* Vai no body (veja o main.jsx) */
+.corpo {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--branco);
+    font-family: 'Barlow', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    accent-color: var(--vermelho);
+    caret-color: var(--vermelho-claro);
+    scrollbar-color: var(--linha) var(--fundo);
+}
+
+h1, h2, h3 { font-weight: 600; line-height: 1.2; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.15rem; }
+
+::selection { background: var(--vermelho); color: #fff; }
+:focus-visible { outline: 2px solid var(--vermelho-claro); outline-offset: 2px; }

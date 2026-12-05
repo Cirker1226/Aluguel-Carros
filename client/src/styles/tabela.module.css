@@ -1,0 +1,8 @@
+.tabela { overflow-x: auto; background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); }
+.tabela table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+.tabela th { text-align: left; padding: 14px 10px; font-size: 0.85rem; font-weight: 600; color: var(--suave); background: var(--campo); border-bottom: 1px solid var(--linha); white-space: nowrap; }
+.tabela td { padding: 14px 10px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+.tabela tbody tr:last-child td { border-bottom: 0; }
+.tabela tbody tr:hover { background: #1b1d21; }
+.tabela td button { margin: 0 6px 6px 0; }
+.tabela .vazio { text-align: center; color: var(--suave); padding: 36px; }

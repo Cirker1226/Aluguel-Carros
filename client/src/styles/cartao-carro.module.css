@@ -1,0 +1,13 @@
+.cartao { display: flex; flex-direction: column; background: var(--painel); border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; transition: border-color 0.2s ease-out, box-shadow 0.2s ease-out, transform 0.2s ease-out; }
+.cartao:hover { border-color: #4a4d55; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); transform: translateY(-3px); }
+.foto { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.foto.semFoto { display: flex; align-items: center; justify-content: center; color: var(--suave); background: var(--campo); }
+.corpo { display: flex; flex-direction: column; flex: 1; padding: 18px; }
+.corpo h3 { margin-bottom: 14px; font-size: 1.25rem; overflow-wrap: anywhere; }
+.corpo dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; align-items: center; margin: 0; font-size: 0.95rem; }
+.corpo dt { color: var(--suave); }
+.corpo dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.acoes { display: flex; gap: 8px; margin-top: auto; padding-top: 16px; }
+
+/* A placa aparece como uma placa de carro */
+.placa { display: inline-block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; padding: 1px 8px; background: var(--branco); color: #000; border-radius: 4px; white-space: nowrap; }
